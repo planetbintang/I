@@ -1,9 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "iban",
-  "huruf_pertama": "i",
-  "huruf_kedua": "b",
-  "bahasa": "Indonesia",
-  "sumber": "KBBI v6.1.0 wordlist",
-  "status_definisi": "perlu-verifikasi-entri-resmi"
-}
+{"kata":"iban","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
